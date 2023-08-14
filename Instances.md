@@ -1,0 +1,4 @@
+| Instance URL                                                                    | Region                           | Notes                                                                                            |
+| ------------------------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [federationtester.matrix.org](https://federationtester.matrix.org) (Official)                           | Cloudflare                            | Operated by [Matrix](https://matrix.org)                                     |
+| [fed.whateveritworks.org](https://fed.whateveritworks.org)                           | Germany                            | Operated by [WhateverItWorks](https://www.whateveritworks.org)                                     |
